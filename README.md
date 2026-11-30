@@ -1,2 +1,2 @@
-# SHOWERS-OF-LOVE
-SHOWERS-OF-LOVE
+# showers-of-LOVE
+Bare Minimum
